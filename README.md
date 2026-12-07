@@ -12,6 +12,8 @@
 | TD6  | Travaux dirigés td06 | :white_check_mark: |
 | TD7  | Travaux dirigés td07 | :white_check_mark: | 
 | TD8  | Travaux dirigés td08 | :white_check_mark: |
+| TD9 | Travaux dirigés td09 | :white_check_mark: |
+| TD10  | Travaux dirigés td10 | :white_check_mark: |
 ## Crédits
 
 Cours de M. Guéry — Faculté d'Économie, UPJV
