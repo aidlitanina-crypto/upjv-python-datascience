@@ -16,6 +16,7 @@ README = """# Python & Data Science — UPJV Amiens
 | TD8  | Travaux dirigés td08 | :white_check_mark: |
 | TD9 | Travaux dirigés td09 | :white_check_mark: |
 | TD10  | Travaux dirigés td10 | :white_check_mark: |
+| TD11  | Travaux dirigés td11 | :white_check_mark: |
 ## Crédits
 
 Cours de M. Guéry — Faculté d'Économie, UPJV
